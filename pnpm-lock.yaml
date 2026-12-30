@@ -3016,8 +3016,8 @@ packages:
   lodash.templatesettings@3.1.1:
     resolution: {integrity: sha512-TcrlEr31tDYnWkHFWDCV3dHYroKEXpJZ2YJYvJdhN+y4AkWMDZ5I4I8XDtUKqSAyG81N7w+I1mFEJtcED+tGqQ==}
 
-  lodash@4.17.21:
-    resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
+  lodash@4.18.1:
+    resolution: {integrity: sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==}
 
   log-symbols@2.2.0:
     resolution: {integrity: sha512-VeIAFslyIerEJLXHziedo2basKbMKtTw3vfn5IzG0XTjhAVEJyNHnL2p7vc+wBDSdQuUpNw3M2u6xb9QsAY5Eg==}
@@ -6474,7 +6474,7 @@ snapshots:
       css-selector-tokenizer: 0.7.3
       icss-utils: 2.1.0
       loader-utils: 1.4.2
-      lodash: 4.17.21
+      lodash: 4.18.1
       postcss: 6.0.23
       postcss-modules-extract-imports: 1.2.1
       postcss-modules-local-by-default: 1.2.0
@@ -6883,7 +6883,7 @@ snapshots:
       js-yaml: 3.14.1
       json-stable-stringify-without-jsonify: 1.0.1
       levn: 0.3.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       minimatch: 3.1.2
       mkdirp: 0.5.6
       natural-compare: 1.4.0
@@ -7625,7 +7625,7 @@ snapshots:
       cli-width: 2.2.1
       external-editor: 3.1.0
       figures: 2.0.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       mute-stream: 0.0.7
       run-async: 2.4.1
       rxjs: 6.6.7
@@ -8524,7 +8524,7 @@ snapshots:
       lodash._reinterpolate: 3.0.0
       lodash.escape: 3.2.0
 
-  lodash@4.17.21: {}
+  lodash@4.18.1: {}
 
   log-symbols@2.2.0:
     dependencies:
@@ -9159,7 +9159,7 @@ snapshots:
   postcss-reporter@5.0.0:
     dependencies:
       chalk: 2.4.2
-      lodash: 4.17.21
+      lodash: 4.18.1
       log-symbols: 2.2.0
       postcss: 6.0.23
 
@@ -9914,7 +9914,7 @@ snapshots:
       ignore: 3.3.10
       imurmurhash: 0.1.4
       known-css-properties: 0.5.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       log-symbols: 2.2.0
       mathml-tag-names: 2.1.3
       meow: 4.0.1
@@ -9985,14 +9985,14 @@ snapshots:
       ajv: 6.12.6
       ajv-keywords: 3.5.2(ajv@6.12.6)
       chalk: 2.4.2
-      lodash: 4.17.21
+      lodash: 4.18.1
       slice-ansi: 1.0.0
       string-width: 2.1.1
 
   table@5.4.6:
     dependencies:
       ajv: 6.12.6
-      lodash: 4.17.21
+      lodash: 4.18.1
       slice-ansi: 2.1.0
       string-width: 3.1.0
 
@@ -10469,7 +10469,7 @@ snapshots:
 
   whatwg-url@8.7.0:
     dependencies:
-      lodash: 4.17.21
+      lodash: 4.18.1
       tr46: 2.1.0
       webidl-conversions: 6.1.0
 
